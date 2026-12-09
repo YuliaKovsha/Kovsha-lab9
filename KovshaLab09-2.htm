@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <META charset="UTF-8">
+    <META name="Description" content="Вільні CSS-класи: назва розділу, текст, виноска">
+    <META name="Keywords" content="CSS, вільні класи, HTML, оформлення">
+    <TITLE>Лаба 9 — Вільні класи</TITLE>
+
+    <STYLE TYPE="text/css">
+        /* Загальне тло та шрифт */
+        BODY {
+            background-color: #FDFDF5;
+            margin: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== ВІЛЬНИЙ КЛАС: назва розділу ===== */
+        .section-title {
+            font-family: Georgia, serif;
+            font-size: 20pt;
+            font-weight: bold;
+            color: #8B0000;
+            border-bottom: 2px solid #8B0000;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        /* ===== ВІЛЬНИЙ КЛАС: основний текст ===== */
+        .main-text {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 14pt;
+            color: #222222;
+            text-align: justify;
+            text-indent: 3%;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        /* ===== ВІЛЬНИЙ КЛАС: виноска ===== */
+        .note {
+            font-size: 10pt;
+            color: #666666;
+            font-style: italic;
+            background-color: #FFF8DC;
+            border-left: 3px solid #DAA520;
+            padding: 6px 10px;
+            margin: 10px 0 20px 20px;
+        }
+
+        /* Додатковий клас для акценту (теж вільний) */
+        .highlight {
+            background-color: #FFFF99;
+            font-weight: bold;
+            color: #8B0000;
+        }
+
+        /* Кнопка-посилання */
+        .btn {
+            display: inline-block;
+            background-color: #0033CC;
+            color: #FFFFFF;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #001A80;
+        }
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<H1 ALIGN="CENTER" STYLE="color: #0033CC;">Завдання 2. Вільні класи</H1>
+
+<P CLASS="main-text">
+    Вільні класи — це класи, які не прив'язані до конкретного тегу. Їх можна
+    застосовувати до будь-якого елемента: до абзацу, до заголовка, до
+    посилання, до <SPAN>тощо</SPAN>. Завдяки цьому можна створювати універсальні
+    стилі, які повторно використовуються на різних сторінках і в різних
+    контекстах.
+</P>
+
+<!-- Клас section-title -->
+<DIV CLASS="section-title">Про класи в CSS</DIV>
+
+<P CLASS="main-text">
+    Класи в CSS позначаються крапкою перед іменем: <CODE>.section-title</CODE>,
+    <CODE>.main-text</CODE>, <CODE>.note</CODE>. У HTML-коді вони
+    застосовуються через атрибут <CODE>class=""</CODE>. Один елемент може мати
+    одразу кілька класів, розділених пробілом.
+</P>
+
+<P CLASS="main-text">
+    Наприклад, цей абзац містить <SPAN CLASS="highlight">важливий фрагмент</SPAN>,
+    виділений жовтим фоном. Для цього використано ще один вільний клас —
+    <CODE>highlight</CODE>. Він теж може застосовуватися до будь-якого тегу.
+</P>
+
+<P CLASS="note">
+    Примітка 1. Класи — це базова і найпоширеніша техніка в сучасному CSS.
+    Саме з них починається компонентний підхід до верстки.
+</P>
+
+<!-- Клас section-title повторно -->
+<DIV CLASS="section-title">Переваги вільних класів</DIV>
+
+<P CLASS="main-text">
+    По-перше, вони універсальні — один і той самий клас можна застосувати
+    до різних елементів. По-друге, їх легко комбінувати: один елемент може
+    мати кілька класів одразу. По-третє, вони дозволяють швидко змінювати
+    зовнішній вигляд усього сайту, редагуючи лише CSS-файл.
+</P>
+
+<P CLASS="main-text">
+    Для наочності ось приклад посилання-кнопки, оформленої класом
+    <CODE>.btn</CODE>:
+    <BR><BR>
+    <A HREF="https://www.google.com/" CLASS="btn" TARGET="_BLANK">Перейти до Google</A>
+</P>
+
+<P CLASS="note">
+    Примітка 2. Кнопка вище — це звичайне посилання &lt;A&gt;, яке завдяки
+    класу виглядає як кнопка. Це ще один приклад сили вільних класів.
+</P>
+
+<!-- Клас section-title повторно -->
+<DIV CLASS="section-title">Висновок</DIV>
+
+<P CLASS="main-text">
+    Таким чином, вільні класи — це зручний і гнучкий інструмент, який дозволяє
+    відокремити структуру HTML-документа від його оформлення. Саме вони
+    лягли в основу сучасних CSS-фреймворків, як-от Bootstrap чи Tailwind.
+</P>
+
+<P CLASS="note">
+    Примітка 3. На цій сторінці класи <CODE>section-title</CODE>,
+    <CODE>main-text</CODE> і <CODE>note</CODE> використані по кілька разів,
+    щоб продемонструвати їх повторне застосування.
+</P>
+
+<HR>
+
+<P ALIGN="RIGHT" STYLE="color: #666; font-size: 12pt;">
+    Студентка групи <B>304-ТН</B> &nbsp; <I>Ковша Ю. В.</I>
+</P>
+
+</BODY>
+</HTML>

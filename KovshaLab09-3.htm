@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <META charset="UTF-8">
+    <META name="Description" content="Класи menu та small для меню і повідомлень">
+    <META name="Keywords" content="CSS, класи, menu, small, HTML, меню">
+    <TITLE>Лаба 9 — Класи menu та small</TITLE>
+
+    <STYLE TYPE="text/css">
+        /* Загальні стилі */
+        BODY {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5F5;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        /* ===== КЛАС MENU: горизонтальне меню ===== */
+        .menu {
+            background-color: #003366;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            text-align: center;
+            border-bottom: 4px solid #FF9900;
+        }
+
+        .menu LI {
+            display: inline-block;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu LI A {
+            display: block;
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-size: 14pt;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .menu LI A:hover {
+            background-color: #FF9900;
+            color: #003366;
+        }
+
+        /* ===== КЛАС SMALL: дрібні повідомлення ===== */
+        .small {
+            font-size: 10pt;
+            color: #777777;
+            font-style: italic;
+            background-color: #EEEEEE;
+            padding: 4px 10px;
+            border-radius: 3px;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        /* Основний текст */
+        .main-text {
+            font-size: 14pt;
+            line-height: 1.6;
+            text-align: justify;
+            text-indent: 2%;
+            margin: 15px 30px;
+        }
+
+        .content {
+            margin: 30px;
+            background-color: #FFFFFF;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        H1 {
+            color: #003366;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        H2 {
+            color: #8B0000;
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 5px;
+        }
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<!-- Горизонтальне меню з класом .menu -->
+<UL CLASS="menu">
+    <LI><A HREF="#">Головна</A></LI>
+    <LI><A HREF="#">Про сайт</A></LI>
+    <LI><A HREF="#">Послуги</A></LI>
+    <LI><A HREF="#">Контакти</A></LI>
+</UL>
+
+<H1>Завдання 3. Класи menu та small</H1>
+
+<!-- Повідомлення з класом .small -->
+<DIV ALIGN="CENTER">
+    <SPAN CLASS="small">Ви перебуваєте на сторінці: KovshaLab09-3.htm</SPAN>
+</DIV>
+
+<DIV CLASS="content">
+
+    <P CLASS="main-text">
+        На цій сторінці продемонстровано два класи: <CODE>menu</CODE> — для
+        оформлення елементів навігаційного меню, та <CODE>small</CODE> — для
+        виведення невеликих інформаційних повідомлень, як-от адреса сторінки,
+        ім'я автора, дата оновлення тощо.
+    </P>
+
+    <H2>Що таке клас menu?</H2>
+
+    <P CLASS="main-text">
+        Клас <CODE>menu</CODE> застосовано до списку <CODE>&lt;UL&gt;</CODE>.
+        Завдяки CSS-правилам список перетворюється на горизонтальне меню: пункти
+        стоять в один рядок, мають темно-синій фон, а при наведенні мишки
+        підсвічуються оранжевим кольором.
+    </P>
+
+    <P CLASS="main-text">
+        Такий підхід дуже зручний: достатньо змінити правила в одному місці — і
+        вигляд меню оновиться на всіх сторінках сайту. Саме так працюють сучасні
+        сайти з навігацією.
+    </P>
+
+    <H2>Що таке клас small?</H2>
+
+    <P CLASS="main-text">
+        Клас <CODE>small</CODE> використовується для дрібних, службових
+        повідомлень: адреса поточної сторінки, дата оновлення, автор матеріалу
+        тощо. Такі повідомлення не повинні відволікати увагу від основного
+        змісту, тому вони мають маленький розмір і сірий колір.
+    </P>
+
+</DIV>
+
+<!-- Ще одне повідомлення .small -->
+<DIV ALIGN="CENTER">
+    <SPAN CLASS="small">Автор сторінки: Ковша Ю. В., група 304-ТН</SPAN>
+</DIV>
+
+<!-- Ще одне повідомлення .small -->
+<DIV ALIGN="CENTER">
+    <SPAN CLASS="small">Останнє оновлення: листопад 2026 року</SPAN>
+</DIV>
+
+<HR>
+
+<P ALIGN="RIGHT" STYLE="color: #666; font-size: 12pt;">
+    Студентка групи <B>304-ТН</B> &nbsp; <I>Ковша Ю. В.</I>
+</P>
+
+</BODY>
+</HTML>

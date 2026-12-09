@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <META charset="UTF-8">
+    <META name="Description" content="Три різні класи для заголовків H2">
+    <META name="Keywords" content="CSS, класи, H2, стилі, HTML">
+    <TITLE>Лаба 9 — Класи для заголовків H2</TITLE>
+
+    <STYLE TYPE="text/css">
+        /* Клас 1: синій, з підкресленням, по центру */
+        H2.center-blue {
+            color: #0033CC;
+            font-size: 22pt;
+            text-align: center;
+            text-decoration: underline;
+            background-color: #E6F0FF;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        /* Клас 2: зелений, зліва, з вертикальною смугою */
+        H2.left-green {
+            color: #006400;
+            font-size: 20pt;
+            text-align: left;
+            border-left: 6px solid #006400;
+            padding-left: 12px;
+            background-color: #F0FFF0;
+        }
+
+        /* Клас 3: темно-червоний, курсив, справа */
+        H2.right-red {
+            color: #8B0000;
+            font-size: 18pt;
+            text-align: right;
+            font-style: italic;
+            font-family: Georgia, serif;
+            border-bottom: 2px dashed #8B0000;
+            padding-bottom: 5px;
+        }
+
+        /* Базовий стиль для абзаців */
+        P {
+            font-family: Arial, sans-serif;
+            font-size: 14pt;
+            text-align: justify;
+            text-indent: 2%;
+            line-height: 1.6;
+            color: #333333;
+        }
+
+        BODY {
+            margin: 25px;
+            background-color: #FAFAFA;
+        }
+    </STYLE>
+</HEAD>
+
+<BODY>
+
+<H1 ALIGN="CENTER">Завдання 1. Три класи для заголовків H2</H1>
+
+<P>
+    На цій сторінці заголовки другого рівня (<CODE>&lt;H2&gt;</CODE>) мають
+    три різні оформлення через класи <CODE>center-blue</CODE>,
+    <CODE>left-green</CODE> і <CODE>right-red</CODE>. Кожен клас
+    використовується кілька разів, щоб показати, що стилі справді працюють
+    як шаблони.
+</P>
+
+<H2 CLASS="center-blue">Перший заголовок із класом center-blue</H2>
+<P>
+    Цей блок тексту йде після синього центрованого заголовка. Заголовок
+    отримав підкреслення, світло-блакитний фон і заокруглені кути.
+</P>
+
+<H2 CLASS="left-green">Другий заголовок із класом left-green</H2>
+<P>
+    Тут заголовок вирівняний ліворуч, має зелену вертикальну смугу зліва
+    та світло-зелений фон. Це класичний стиль для розділів статті.
+</P>
+
+<H2 CLASS="right-red">Третій заголовок із класом right-red</H2>
+<P>
+    Цей заголовок вирівняний праворуч, написаний курсивом темно-червоного
+    кольору та має пунктирну лінію знизу.
+</P>
+
+<H2 CLASS="center-blue">Ще один синій заголовок</H2>
+<P>
+    Ось і повторне використання класу <CODE>center-blue</CODE>. Оформлення
+    повністю збігається з першим заголовком — це і є сенс класів:
+    один раз описали стиль, а застосовуємо багато разів.
+</P>
+
+<H2 CLASS="left-green">Ще один зелений заголовок</H2>
+<P>
+    Клас <CODE>left-green</CODE> застосовано вдруге. Усі елементи з цим
+    класом матимуть однаковий вигляд.
+</P>
+
+<H2 CLASS="right-red">Ще один червоний заголовок</H2>
+<P>
+    І знову <CODE>right-red</CODE>. Три класи — шість заголовків у документі.
+</P>
+
+<HR>
+
+<P ALIGN="RIGHT" STYLE="color: #666;">
+    Студентка групи <B>304-ТН</B> &nbsp; <I>Ковша Ю. В.</I>
+</P>
+
+</BODY>
+</HTML>
